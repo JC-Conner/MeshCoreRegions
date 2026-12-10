@@ -1,0 +1,3344 @@
+{
+    "schema": 1,
+    "generated_at": "2026-12-10T09:56:25.039Z",
+    "catalog_refreshed_at": "2026-12-10T06:04:38Z",
+    "prompt_version": "v5",
+    "models": [],
+    "partial_countries": [],
+    "regions": {
+        "allgaeu": {
+            "level": "REGION",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "altes-land": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "bergischesland": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "bergstrasse": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 49.7,
+            "lon": 8.66,
+            "radius_km": 60.0,
+            "confidence": "MEDIUM"
+        },
+        "bonn": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "HIGH"
+        },
+        "braunschweig": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "bremesh": {
+            "level": "REGION",
+            "geo_parent": "de-hb",
+            "confidence": "MEDIUM"
+        },
+        "bsmesh": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "dach": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de": {
+            "level": "COUNTRY",
+            "lat": 51.0,
+            "lon": 10.0,
+            "radius_km": 400.0,
+            "confidence": "HIGH"
+        },
+        "de-aachen": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-abo": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-allgaeu": {
+            "level": "REGION",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-aur": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-bay": {
+            "level": "STATE",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-bb": {
+            "level": "STATE",
+            "geo_parent": "de-ost",
+            "lat": 52.4,
+            "lon": 13.5,
+            "radius_km": 70.0,
+            "confidence": "HIGH"
+        },
+        "de-bb-bar": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-be": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "LOW"
+        },
+        "de-bb-brb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "LOW"
+        },
+        "de-bb-cb": {
+            "level": "LOCAL",
+            "geo_parent": "de-bb",
+            "confidence": "HIGH"
+        },
+        "de-bb-cw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "LOW"
+        },
+        "de-bb-ee": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-ffo": {
+            "level": "LOCAL",
+            "geo_parent": "de-bb",
+            "confidence": "HIGH"
+        },
+        "de-bb-hvl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-lds": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-los": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-mol": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-ohv": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-opr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-osl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-pm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-pr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-spn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-srb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "LOW"
+        },
+        "de-bb-tf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bb-um": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bb",
+            "confidence": "MEDIUM"
+        },
+        "de-bc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-be": {
+            "level": "STATE",
+            "geo_parent": "de-ost",
+            "lat": 52.52,
+            "lon": 13.4,
+            "radius_km": 25.0,
+            "confidence": "HIGH"
+        },
+        "de-be-bb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-be-fr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-be-gps": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-be-lichtenberg": {
+            "level": "LOCAL",
+            "geo_parent": "de-be",
+            "confidence": "MEDIUM"
+        },
+        "de-be-neukoelln": {
+            "level": "LOCAL",
+            "geo_parent": "de-be",
+            "confidence": "MEDIUM"
+        },
+        "de-be-rudow": {
+            "level": "LOCAL",
+            "geo_parent": "de-be",
+            "confidence": "MEDIUM"
+        },
+        "de-be-sw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-be-th": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-be-ulm": {
+            "level": "LOCAL",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-bebb": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-bensheim": {
+            "level": "LOCAL",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-ber": {
+            "level": "DISTRICT",
+            "geo_parent": "de-be",
+            "confidence": "LOW"
+        },
+        "de-bs": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-bw": {
+            "level": "STATE",
+            "geo_parent": "de-sued",
+            "lat": 48.6,
+            "lon": 9.0,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-bw-a22": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-aa": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-adk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-bad": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "HIGH"
+        },
+        "de-bw-bad-bad": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw-bad",
+            "confidence": "LOW"
+        },
+        "de-bw-bb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-bc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-bh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-bk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-br": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-cr": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-cw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-em": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-es": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-fds": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-fr": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-gd": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-gp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-hd": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-hdh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-heslach": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-hn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-hor": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-ka": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "HIGH"
+        },
+        "de-bw-kg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-kn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-lb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-leo": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-loe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-lph": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-ma": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-mn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-mos": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-muel": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-nt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-obk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-og": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-ost": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-pf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-ra": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-rt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-rv": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-rw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-s": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "HIGH"
+        },
+        "de-bw-sbh": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-sha": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-sig": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-st": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-str": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-sued": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-swb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-ttm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-tue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-tut": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-ul": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-ulm": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-va": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-vai": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bw-vs": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-wn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-wt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bw-zak": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-bwl": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-bwl-gp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bwl",
+            "confidence": "LOW"
+        },
+        "de-bwl-hdh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bwl",
+            "confidence": "LOW"
+        },
+        "de-bwl-str": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bwl",
+            "confidence": "LOW"
+        },
+        "de-by": {
+            "level": "STATE",
+            "geo_parent": "de-sued",
+            "lat": 48.9,
+            "lon": 11.4,
+            "radius_km": 80.0,
+            "confidence": "HIGH"
+        },
+        "de-by-agb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-an": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ans": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-aug": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-aux": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-bg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-bw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-bwald": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "MEDIUM"
+        },
+        "de-by-co": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-da": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-dah": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-deg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ndb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-dlg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ebe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ebe-marktschwaben": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-ebe",
+            "confidence": "LOW"
+        },
+        "de-by-ed": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-emm": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "MEDIUM"
+        },
+        "de-by-enm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-ffb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-fr": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "MEDIUM"
+        },
+        "de-by-fr-fue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-fr",
+            "confidence": "LOW"
+        },
+        "de-by-fra": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-fs": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-fue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-gap": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-gz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ill": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-in": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-kats": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-kats-brk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-kats",
+            "confidence": "LOW"
+        },
+        "de-by-kc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-kg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-kru": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "LOW"
+        },
+        "de-by-kt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-la": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ndb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-lau": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "LOW"
+        },
+        "de-by-li": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-mf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-mfr": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-mfr-er": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-mfr",
+            "confidence": "HIGH"
+        },
+        "de-by-mfr-erh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-mfr-fue": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-mfr",
+            "confidence": "HIGH"
+        },
+        "de-by-mfr-n": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-mfr",
+            "confidence": "HIGH"
+        },
+        "de-by-mfr-nea": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-mil": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-mitte": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-mme": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-mn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-msp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-muc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "HIGH"
+        },
+        "de-by-nbay": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-nbg": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-mfr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ndb": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-nord": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-nu": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-nwald": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-oa": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-oal": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-by-obay": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-obb": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-ofr": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-ofr-ba": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-bt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-co": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-fo": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-ho": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-kc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-ku": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ofr-nai": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "LOW"
+        },
+        "de-by-ofr-peg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ofr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-opf": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-opf-emcomm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-opf",
+            "confidence": "LOW"
+        },
+        "de-by-opf-new": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-opf",
+            "confidence": "MEDIUM"
+        },
+        "de-by-opf-tir": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-opf",
+            "confidence": "MEDIUM"
+        },
+        "de-by-opf-wen": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-opf",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ost": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-otn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-otr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-pa": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ndb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-paf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-pan": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ndb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-piflas": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-la",
+            "confidence": "LOW"
+        },
+        "de-by-rgbg": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-opf",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ro": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-schw": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-sr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ndb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-sta": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-sued": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-sw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-ua": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-uf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-ufr": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "HIGH"
+        },
+        "de-by-ufr-has": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ufr-kt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ufr-msp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ufr-sw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ufr-wue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-by-ul": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-west": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-by-wm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-by-wue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-ufr",
+            "confidence": "MEDIUM"
+        },
+        "de-de": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-debb": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-doomsday": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-drb": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-drg": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-du": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-dus": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-dx": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-eic": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-eifel": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-emd": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-erz": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-ffm": {
+            "level": "LOCAL",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-ffnw": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-fmo": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-fr": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-fra": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-franken": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "MEDIUM"
+        },
+        "de-fri": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-fri-whv": {
+            "level": "LOCAL",
+            "geo_parent": "de-fri",
+            "confidence": "LOW"
+        },
+        "de-gl": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-goe": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-h-hi": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ham": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-hansemesh": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-hartz": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-harz": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-hb": {
+            "level": "STATE",
+            "geo_parent": "de-nord",
+            "lat": 53.08,
+            "lon": 8.8,
+            "radius_km": 25.0,
+            "confidence": "HIGH"
+        },
+        "de-hb-aumund": {
+            "level": "LOCAL",
+            "geo_parent": "de-hb",
+            "confidence": "MEDIUM"
+        },
+        "de-hb-bhv": {
+            "level": "LOCAL",
+            "geo_parent": "de-hb",
+            "confidence": "HIGH"
+        },
+        "de-hb-blumenthal": {
+            "level": "LOCAL",
+            "geo_parent": "de-hb",
+            "confidence": "MEDIUM"
+        },
+        "de-he": {
+            "level": "STATE",
+            "geo_parent": "de-west",
+            "lat": 50.6,
+            "lon": 9.0,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-he-da": {
+            "level": "LOCAL",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-fb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-fd": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-fz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-he-gi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-gi-gi": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-gi",
+            "confidence": "LOW"
+        },
+        "de-he-hef": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-hr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-he-kb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-he-ks": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-ldk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-mkk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-mr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-mtk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-of": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-vb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "de-he-vb-als": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-ant": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-grb": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-kir": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-lat": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-slz": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-swt": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-ulr": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-vb-war": {
+            "level": "LOCAL",
+            "geo_parent": "de-he-vb",
+            "confidence": "LOW"
+        },
+        "de-he-wmk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-he-woelfersheim": {
+            "level": "LOCAL",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-hes": {
+            "level": "STATE",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-hf": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-hgw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-hh": {
+            "level": "STATE",
+            "geo_parent": "de-nord",
+            "lat": 53.55,
+            "lon": 10.0,
+            "radius_km": 25.0,
+            "confidence": "HIGH"
+        },
+        "de-hh-bergedorf": {
+            "level": "LOCAL",
+            "geo_parent": "de-hh",
+            "confidence": "MEDIUM"
+        },
+        "de-hh-la": {
+            "level": "DISTRICT",
+            "geo_parent": "de-hh",
+            "confidence": "LOW"
+        },
+        "de-hi": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-hn": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-hsk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-ka": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "de-ka-bw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-katschutz": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-ki": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-kiel": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-kl": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-ko": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-koblenz": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-ks": {
+            "level": "DISTRICT",
+            "geo_parent": "de-he",
+            "confidence": "LOW"
+        },
+        "de-ks-goe": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-laho": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-lb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-lbc": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-le": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-lemfoerde": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-lkos": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-magdeburg": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "MEDIUM"
+        },
+        "de-mh": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-mi": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-mitte": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 51.0,
+            "lon": 12.0,
+            "radius_km": 100.0,
+            "confidence": "HIGH"
+        },
+        "de-mitte-des": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mitte",
+            "confidence": "LOW"
+        },
+        "de-mpids": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-msl": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-muc": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-obb",
+            "confidence": "MEDIUM"
+        },
+        "de-mv": {
+            "level": "STATE",
+            "geo_parent": "de-ost",
+            "lat": 53.6,
+            "lon": 12.7,
+            "radius_km": 70.0,
+            "confidence": "HIGH"
+        },
+        "de-mv-dbr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-mv-hgw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-mv-hro": {
+            "level": "LOCAL",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-hst": {
+            "level": "LOCAL",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-lro": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-lup": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-mse": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-nb": {
+            "level": "LOCAL",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-nwm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-ovp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-rug": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-sbg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-mv-sn": {
+            "level": "LOCAL",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-mv-vg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-mv-vr": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "MEDIUM"
+        },
+        "de-nds": {
+            "level": "STATE",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-nds-lkos": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nds",
+            "confidence": "LOW"
+        },
+        "de-ne": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ne-aur": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ne",
+            "confidence": "LOW"
+        },
+        "de-ne-ce": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ne",
+            "confidence": "LOW"
+        },
+        "de-ne-lip": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ne",
+            "confidence": "LOW"
+        },
+        "de-ne-wtm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ne",
+            "confidence": "LOW"
+        },
+        "de-ni": {
+            "level": "STATE",
+            "geo_parent": "de-nord",
+            "lat": 52.6,
+            "lon": 9.5,
+            "radius_km": 80.0,
+            "confidence": "HIGH"
+        },
+        "de-ni-aur": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-bra": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-bs": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-bu": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-ce": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-clp": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-cux": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-dan": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-dh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-el": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-emd": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-emden": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-ems": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-fri": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-frie": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-gf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-goe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-gs": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-h": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "HIGH"
+        },
+        "de-ni-he": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-hi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-hk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-hm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-hm-ho": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni-hm",
+            "confidence": "LOW"
+        },
+        "de-ni-hol": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-ler": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-lg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-ni": {
+            "level": "STATE",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-noh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-nom": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-oha": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-ohz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-ol": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-os": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-pe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-ri": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-row": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-shg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-shg-auetal": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni-shg",
+            "confidence": "LOW"
+        },
+        "de-ni-stm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-sz": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-ue": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-vec": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-wbl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-wf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-whv": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-wl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-ni-wob": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-wst": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ni-wtm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-nl-lip": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nom": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-nor": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-nord": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 53.5,
+            "lon": 9.5,
+            "radius_km": 120.0,
+            "confidence": "HIGH"
+        },
+        "de-north": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-nrw": {
+            "level": "STATE",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-ns": {
+            "level": "STATE",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-nue": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-nw": {
+            "level": "STATE",
+            "geo_parent": "de-west",
+            "lat": 51.5,
+            "lon": 7.5,
+            "radius_km": 70.0,
+            "confidence": "HIGH"
+        },
+        "de-nw-ac": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-bf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-bi": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-bn": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-bo": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-dn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-dt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-erf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-gl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-gm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-gt": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-ham": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-hamm": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-hf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-hol": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-hsk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-hx": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-le": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-lip": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-lip-dt": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-lip",
+            "confidence": "LOW"
+        },
+        "de-nw-lkmi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-me": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-mh": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-mi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-mitte": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-mk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-ms": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-oe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-owl": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-pb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-pb-ahden": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-pb",
+            "confidence": "LOW"
+        },
+        "de-nw-pb-sennelager": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-pb",
+            "confidence": "LOW"
+        },
+        "de-nw-re": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-rkn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-rkn-dmg": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-rkn",
+            "confidence": "LOW"
+        },
+        "de-nw-rkn-gv": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-rkn",
+            "confidence": "LOW"
+        },
+        "de-nw-rkn-ne": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-rkn",
+            "confidence": "LOW"
+        },
+        "de-nw-shg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-so": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-so-lippstadt": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw-so",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-st": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-su": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-te": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nw-waf": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-wes": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-wesel": {
+            "level": "DISTRICT",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-nw-west": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-nwm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-mv",
+            "confidence": "LOW"
+        },
+        "de-oa": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-oa-oal": {
+            "level": "DISTRICT",
+            "geo_parent": "de-oa",
+            "confidence": "LOW"
+        },
+        "de-oal": {
+            "level": "DISTRICT",
+            "geo_parent": "de-by-schw",
+            "confidence": "MEDIUM"
+        },
+        "de-ob": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-obb": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "LOW"
+        },
+        "de-oeb": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-os": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-ost": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 52.0,
+            "lon": 13.5,
+            "radius_km": 120.0,
+            "confidence": "HIGH"
+        },
+        "de-ostfriesland": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-owl": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-pi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-rhoen": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-rlp": {
+            "level": "STATE",
+            "geo_parent": "de-rp",
+            "confidence": "LOW"
+        },
+        "de-rlp-az": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rlp",
+            "confidence": "LOW"
+        },
+        "de-rlp-dbg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rlp",
+            "confidence": "MEDIUM"
+        },
+        "de-roehn": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-roettingen": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-ufr",
+            "confidence": "LOW"
+        },
+        "de-rp": {
+            "level": "STATE",
+            "geo_parent": "de-west",
+            "lat": 49.9,
+            "lon": 7.4,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-rp-aw": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-dbg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-drg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "LOW"
+        },
+        "de-rp-ger": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-ingelheim": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-kh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-kl": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-ko": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-koblenz": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-kus": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-sp": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-wei": {
+            "level": "REGION",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-westerwal": {
+            "level": "REGION",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-rp-woerth": {
+            "level": "LOCAL",
+            "geo_parent": "de-rp",
+            "confidence": "LOW"
+        },
+        "de-rp-ww": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "de-ruhrgebiet": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-sa": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-saa": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-saarlorlux": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-sar": {
+            "level": "STATE",
+            "geo_parent": "de-sl",
+            "confidence": "LOW"
+        },
+        "de-sh": {
+            "level": "STATE",
+            "geo_parent": "de-nord",
+            "lat": 54.2,
+            "lon": 9.7,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-sh-eck": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-hl": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "HIGH"
+        },
+        "de-sh-iz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-ki": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "HIGH"
+        },
+        "de-sh-kiel": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "HIGH"
+        },
+        "de-sh-nms": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-nord": {
+            "level": "REGION",
+            "geo_parent": "de-sh",
+            "confidence": "LOW"
+        },
+        "de-sh-od": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-oh": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-pi": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-pi-flora": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh-pi",
+            "confidence": "LOW"
+        },
+        "de-sh-pi-quickborn": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh-pi",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-ploe": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-ploen": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-preetz": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-rd": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-rdeck": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-rdeck-eck": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh-rdeck",
+            "confidence": "LOW"
+        },
+        "de-sh-rz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-se": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-sl": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-slfl": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sh-wacken": {
+            "level": "LOCAL",
+            "geo_parent": "de-sh",
+            "confidence": "MEDIUM"
+        },
+        "de-sha": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-si": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "de-sl": {
+            "level": "STATE",
+            "geo_parent": "de-west",
+            "lat": 49.4,
+            "lon": 6.9,
+            "radius_km": 30.0,
+            "confidence": "HIGH"
+        },
+        "de-sl-beck": {
+            "level": "LOCAL",
+            "geo_parent": "de-sl",
+            "confidence": "LOW"
+        },
+        "de-sn": {
+            "level": "STATE",
+            "geo_parent": "de-mitte",
+            "lat": 51.0,
+            "lon": 13.2,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-sn-bz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-c": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-c-stonehenge": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn-c",
+            "confidence": "LOW"
+        },
+        "de-sn-chemnitz": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-dd": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-dd-mei": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn-dd",
+            "confidence": "LOW"
+        },
+        "de-sn-de": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-dresden": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-erz": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-erzgebirge": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-fg": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-gr": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-grm": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-km": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-leipzig": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-mab": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-mei": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-mek": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-mitte": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-msn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-pir": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-to": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-vms": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-vvo": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-sn-zi": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-sn-zwickau": {
+            "level": "LOCAL",
+            "geo_parent": "de-sn",
+            "confidence": "MEDIUM"
+        },
+        "de-solling": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-st": {
+            "level": "STATE",
+            "geo_parent": "de-mitte",
+            "lat": 51.8,
+            "lon": 11.8,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-st-blk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-de": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-ga": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-hal": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "MEDIUM"
+        },
+        "de-st-hbs": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-hz": {
+            "level": "DISTRICT",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-md": {
+            "level": "REGION",
+            "geo_parent": "de-st",
+            "confidence": "MEDIUM"
+        },
+        "de-st-mitte": {
+            "level": "REGION",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-oeb": {
+            "level": "DISTRICT",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-saw": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-st-sk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-str": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-su": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "LOW"
+        },
+        "de-sued": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 48.5,
+            "lon": 10.5,
+            "radius_km": 120.0,
+            "confidence": "HIGH"
+        },
+        "de-suedwest": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-sz": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-taubertal": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "de-th": {
+            "level": "STATE",
+            "geo_parent": "de-mitte",
+            "lat": 50.9,
+            "lon": 11.0,
+            "radius_km": 60.0,
+            "confidence": "HIGH"
+        },
+        "de-th-abg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-ap": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-ea": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-ef": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "HIGH"
+        },
+        "de-th-gth": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-hbn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-il": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-j": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-jena": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-mhl": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-ost": {
+            "level": "REGION",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-ren": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-shk": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-shl": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-slz": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-sm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-sok": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-son": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-sued": {
+            "level": "REGION",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-th-themar": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-wak": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "de-th-we": {
+            "level": "LOCAL",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-thals": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-thecore": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-tn": {
+            "level": "DISTRICT",
+            "geo_parent": "de-th",
+            "confidence": "LOW"
+        },
+        "de-uff": {
+            "level": "DISTRICT",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "de-vms": {
+            "level": "REGION",
+            "geo_parent": "de-sn",
+            "confidence": "LOW"
+        },
+        "de-wb": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "LOW"
+        },
+        "de-west": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "lat": 50.5,
+            "lon": 7.5,
+            "radius_km": 120.0,
+            "confidence": "HIGH"
+        },
+        "de-wingst": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-wn": {
+            "level": "LOCAL",
+            "geo_parent": "de-bw",
+            "confidence": "LOW"
+        },
+        "de-wob": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "de-wtm": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "LOW"
+        },
+        "de-wue": {
+            "level": "LOCAL",
+            "geo_parent": "de-by-ufr",
+            "confidence": "LOW"
+        },
+        "dk": {
+            "level": "COUNTRY",
+            "confidence": "HIGH"
+        },
+        "dk-3kant": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "confidence": "MEDIUM"
+        },
+        "dk-aarhus": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-mdj",
+            "confidence": "HIGH"
+        },
+        "dk-bhm": {
+            "level": "DISTRICT",
+            "geo_parent": "dk",
+            "confidence": "LOW"
+        },
+        "dk-djurs": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-mdj",
+            "confidence": "MEDIUM"
+        },
+        "dk-fyn": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-assens": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-faaborg": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-middelfart": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-nyborg": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-odense": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-ringe": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-fyn-svendborg": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-fyn",
+            "confidence": "HIGH"
+        },
+        "dk-horsens": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-mdj",
+            "confidence": "HIGH"
+        },
+        "dk-jylland": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "confidence": "HIGH"
+        },
+        "dk-jyllandregion": {
+            "level": "REGION",
+            "geo_parent": "dk-jylland",
+            "confidence": "LOW"
+        },
+        "dk-kbh": {
+            "level": "LOCAL",
+            "geo_parent": "dk-sjl",
+            "confidence": "LOW"
+        },
+        "dk-mdj": {
+            "level": "REGION",
+            "geo_parent": "dk-jylland",
+            "confidence": "HIGH"
+        },
+        "dk-mj": {
+            "level": "REGION",
+            "geo_parent": "dk-jylland",
+            "confidence": "LOW"
+        },
+        "dk-nordsjaelland": {
+            "level": "DISTRICT",
+            "geo_parent": "dk-sjl",
+            "confidence": "MEDIUM"
+        },
+        "dk-oj": {
+            "level": "REGION",
+            "geo_parent": "dk-jylland",
+            "confidence": "LOW"
+        },
+        "dk-sdj": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "lat": 55.3,
+            "lon": 9.4,
+            "radius_km": 100.0,
+            "confidence": "MEDIUM"
+        },
+        "dk-sdjr": {
+            "level": "REGION",
+            "geo_parent": "dk-jylland",
+            "confidence": "LOW"
+        },
+        "dk-sdk": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "confidence": "LOW"
+        },
+        "dk-sjl": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "lat": 55.4,
+            "lon": 11.6,
+            "radius_km": 62.0,
+            "confidence": "MEDIUM"
+        },
+        "dk-syd": {
+            "level": "REGION",
+            "geo_parent": "dk",
+            "confidence": "LOW"
+        },
+        "drielande": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "eifel": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "frankfurt": {
+            "level": "LOCAL",
+            "geo_parent": "de-he",
+            "confidence": "MEDIUM"
+        },
+        "halle": {
+            "level": "LOCAL",
+            "geo_parent": "de-st",
+            "confidence": "HIGH"
+        },
+        "hannover": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "HIGH"
+        },
+        "hansemesh": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "heidemesh": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "hildesheim": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "isarmesh": {
+            "level": "REGION",
+            "geo_parent": "de-by",
+            "confidence": "MEDIUM"
+        },
+        "koeln": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "HIGH"
+        },
+        "landkreis-harburg": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "leverkusen": {
+            "level": "LOCAL",
+            "geo_parent": "de-nw",
+            "confidence": "HIGH"
+        },
+        "lk-stade": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "niederrhein": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "nordbaden": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "odenwald": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "ostfriesland": {
+            "level": "REGION",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "pamina": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "LOW"
+        },
+        "peine": {
+            "level": "DISTRICT",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "rennsteigmesh": {
+            "level": "REGION",
+            "geo_parent": "de-th",
+            "confidence": "MEDIUM"
+        },
+        "rhein-main": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "rhein-neckar": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "rheinland": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "ruhrgebiet": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "saarlorlux": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "samtgemeinde-tostedt": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "sauerland": {
+            "level": "REGION",
+            "geo_parent": "de-nw",
+            "confidence": "MEDIUM"
+        },
+        "schwarzwald": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "seevetal": {
+            "level": "LOCAL",
+            "geo_parent": "de-ni",
+            "confidence": "MEDIUM"
+        },
+        "suedbaden": {
+            "level": "REGION",
+            "geo_parent": "de-bw",
+            "confidence": "MEDIUM"
+        },
+        "taunus": {
+            "level": "REGION",
+            "geo_parent": "de-he",
+            "lat": 50.2,
+            "lon": 8.45,
+            "radius_km": 40.0,
+            "confidence": "MEDIUM"
+        },
+        "trier": {
+            "level": "DISTRICT",
+            "geo_parent": "de-rp",
+            "lat": 49.75,
+            "lon": 6.64,
+            "radius_km": 12.0,
+            "confidence": "HIGH"
+        },
+        "upper-rhine": {
+            "level": "REGION",
+            "geo_parent": "de",
+            "confidence": "MEDIUM"
+        },
+        "westerwald": {
+            "level": "REGION",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        },
+        "westpfalz": {
+            "level": "REGION",
+            "geo_parent": "de-rp",
+            "confidence": "MEDIUM"
+        }
+    }
+}
